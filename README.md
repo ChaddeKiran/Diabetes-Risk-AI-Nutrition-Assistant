@@ -304,9 +304,7 @@ npm run prisma:studio   # Open Prisma Studio
 3. Set `VITE_API_URL` to production backend URL
 
 ## License
-
-MIT
-
+PES MCOE
 ## Support
 
 For issues and questions, please open an issue in the repository.
