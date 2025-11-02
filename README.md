@@ -313,3 +313,4 @@ For issues and questions, please open an issue in the repository.
 
 # smart-diabetes-prediction
 # smart-diabetes-prediction
+# Diabetes-Risk-AI-Nutrition-Assistant
